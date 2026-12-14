@@ -14,14 +14,28 @@
   },
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "arabic",
+    "arabic-nlp",
     "lexicon",
     "dictionary",
+    "morphology",
+    "linguistics",
     "siwar",
-    "ksaa"
+    "ksaa",
+    "typescript"
   ],
+  "author": "Osama Ata",
   "license": "MIT",
+  "homepage": "https://github.com/osama-ata/siwar-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/osama-ata/siwar-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/osama-ata/siwar-mcp/issues"
+  },
   "engines": {
     "node": ">=18.0.0"
   },
