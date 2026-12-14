@@ -35,7 +35,7 @@ Add this to your MCP client configuration (e.g., Claude Desktop, Cursor, Antigra
   "mcpServers": {
     "siwar": {
       "command": "node",
-      "args": ["/Users/osamata/coding/siwar-mcp/dist/index.js"],
+      "args": ["/path/to/siwar-mcp/dist/index.js"],
       "env": {
         "SIWAR_API_KEY": "your-siwar-api-key"
       }
