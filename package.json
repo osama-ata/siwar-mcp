@@ -1,0 +1,36 @@
+{
+  "name": "siwar-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Siwar Arabic Lexicon API (siwar.ksaa.gov.sa)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "siwar-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "arabic",
+    "lexicon",
+    "dictionary",
+    "siwar",
+    "ksaa"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
